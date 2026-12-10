@@ -4,21 +4,22 @@
     "url": "https://kotodama.dev/",
     "icon": "https://icons.duckduckgo.com/ip3/kotodama.dev.ico",
     "slug": "web-publica",
-    "status": "up",
+    "status": "down",
     "uptime": "99.85%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.85%",
     "time": 799,
-    "timeDay": 705,
-    "timeWeek": 770,
-    "timeMonth": 878,
+    "timeDay": 733,
+    "timeWeek": 731,
+    "timeMonth": 854,
     "timeYear": 799,
     "dailyMinutesDown": {
       "2026-09-12": 8,
       "2026-09-21": 13,
-      "2026-10-24": 204
+      "2026-10-24": 204,
+      "2026-12-10": 1
     }
   },
   {
@@ -26,21 +27,22 @@
     "url": "https://kotodama.dev/health?service=php",
     "icon": "https://icons.duckduckgo.com/ip3/kotodama.dev.ico",
     "slug": "php",
-    "status": "up",
+    "status": "down",
     "uptime": "99.86%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.86%",
     "time": 406,
-    "timeDay": 424,
-    "timeWeek": 403,
+    "timeDay": 395,
+    "timeWeek": 394,
     "timeMonth": 420,
     "timeYear": 406,
     "dailyMinutesDown": {
       "2026-09-12": 4,
       "2026-09-21": 8,
-      "2026-10-24": 204
+      "2026-10-24": 204,
+      "2026-12-10": 1
     }
   },
   {
@@ -48,20 +50,21 @@
     "url": "https://kotodama.dev/health?service=database",
     "icon": "https://icons.duckduckgo.com/ip3/kotodama.dev.ico",
     "slug": "sq-lite",
-    "status": "up",
+    "status": "down",
     "uptime": "99.97%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
-    "time": 605,
-    "timeDay": 434,
-    "timeWeek": 501,
+    "time": 604,
+    "timeDay": 425,
+    "timeWeek": 453,
     "timeMonth": 465,
-    "timeYear": 605,
+    "timeYear": 604,
     "dailyMinutesDown": {
       "2026-09-16": 30,
-      "2026-09-21": 17
+      "2026-09-21": 17,
+      "2026-12-10": 0
     }
   },
   {
@@ -69,19 +72,20 @@
     "url": "https://kotodama.dev/health?service=storage",
     "icon": "https://icons.duckduckgo.com/ip3/kotodama.dev.ico",
     "slug": "almacenamiento",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 625,
-    "timeDay": 495,
-    "timeWeek": 459,
+    "time": 623,
+    "timeDay": 392,
+    "timeWeek": 437,
     "timeMonth": 495,
-    "timeYear": 625,
+    "timeYear": 623,
     "dailyMinutesDown": {
-      "2026-09-21": 2
+      "2026-09-21": 2,
+      "2026-12-10": 0
     }
   }
 ]
